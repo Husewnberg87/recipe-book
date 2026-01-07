@@ -1,9 +1,7 @@
 package com.example.finalproject.util
 
-import com.example.cookingapp.model.BakingRecipe
-import com.example.cookingapp.model.NonVegetarianRecipe
-import com.example.cookingapp.model.Recipe
-import com.example.cookingapp.model.VegetarianRecipe
+
+import com.example.finalproject.model.BakingRecipe
 import com.example.finalproject.model.NonVegetarianRecipe
 import com.example.finalproject.model.Recipe
 import com.example.finalproject.model.VegetarianRecipe
