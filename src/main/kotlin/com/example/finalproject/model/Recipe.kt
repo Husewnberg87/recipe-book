@@ -2,7 +2,7 @@ package com.example.finalproject.model
 
 abstract class Recipe(
     private var name: String,
-    private var ingredients: List<String>,
+    private var ingredients: List<Ingredient>,
     private var instructions: String
 ) {
 
@@ -11,7 +11,7 @@ abstract class Recipe(
         return name
     }
 
-    fun getIngredients(): List<String> {
+    fun getIngredients(): List<Ingredient> {
         return ingredients
     }
 
@@ -26,7 +26,7 @@ abstract class Recipe(
         }
     }
 
-    fun setIngredients(ingredients: List<String>) {
+    fun setIngredients(ingredients: List<Ingredient>) {
         if (ingredients.isNotEmpty()) {
             this.ingredients = ingredients
         }
@@ -38,5 +38,5 @@ abstract class Recipe(
         }
     }
     // will be implemented later
-    abstract fun getRecipeType(): String
+    abstract fun getRecipeType(): RecipeType
 }

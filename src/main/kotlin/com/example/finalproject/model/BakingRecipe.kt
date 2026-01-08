@@ -1,7 +1,7 @@
 package com.example.finalproject.model
 class BakingRecipe(
     name: String,
-    ingredients: List<String>,
+    ingredients: List<Ingredient>,
     instructions: String,
     private var ovenTemp: Double,
     private var bakeTime: Double
@@ -11,8 +11,8 @@ class BakingRecipe(
         return bakeTime
     }
 
-    override fun getRecipeType(): String {
-        return "Baking"
+    override fun getRecipeType(): RecipeType {
+        return RecipeType.BAKING
     }
 
     fun getOvenTemp(): Double {

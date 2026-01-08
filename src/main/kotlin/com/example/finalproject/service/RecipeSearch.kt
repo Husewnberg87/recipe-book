@@ -25,7 +25,7 @@ class RecipeSearch {
     fun searchByIngredient(ingredient: String): List<Recipe> {
         return recipes.filter { recipe ->
             recipe.getIngredients().any {
-                it.contains(ingredient, ignoreCase = true)
+                it.name.contains(ingredient, ignoreCase = true)
             }
         }
     }
